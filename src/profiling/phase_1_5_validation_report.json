@@ -1,0 +1,73 @@
+{
+  "rules": {
+    "max_key_field_missing_like_pct": 30.0,
+    "max_type_mismatch_pct": 25.0,
+    "max_missing_columns": 0,
+    "max_unexpected_non_allowlist_columns": 0,
+    "allowed_unexpected_columns": [
+      "inference_hint",
+      "unexpected_structure"
+    ],
+    "key_null_fields": [
+      "event_id",
+      "event_ts",
+      "device_id",
+      "user_id",
+      "session_id"
+    ]
+  },
+  "summary": [
+    {
+      "dataset": "telemetry",
+      "key_field_max_missing_like_pct": 19.4,
+      "max_type_mismatch_pct": 17.91,
+      "missing_columns": 0,
+      "unexpected_columns": 2,
+      "unexpected_non_allowlist_columns": 0,
+      "null_rule_pass": true,
+      "type_rule_pass": true,
+      "missing_columns_rule_pass": true,
+      "unexpected_columns_rule_pass": true,
+      "overall_pass": true
+    },
+    {
+      "dataset": "logs",
+      "key_field_max_missing_like_pct": 26.67,
+      "max_type_mismatch_pct": 8.33,
+      "missing_columns": 0,
+      "unexpected_columns": 2,
+      "unexpected_non_allowlist_columns": 0,
+      "null_rule_pass": true,
+      "type_rule_pass": true,
+      "missing_columns_rule_pass": true,
+      "unexpected_columns_rule_pass": true,
+      "overall_pass": true
+    },
+    {
+      "dataset": "app",
+      "key_field_max_missing_like_pct": 19.1,
+      "max_type_mismatch_pct": 11.24,
+      "missing_columns": 0,
+      "unexpected_columns": 2,
+      "unexpected_non_allowlist_columns": 0,
+      "null_rule_pass": true,
+      "type_rule_pass": true,
+      "missing_columns_rule_pass": true,
+      "unexpected_columns_rule_pass": true,
+      "overall_pass": true
+    },
+    {
+      "dataset": "network",
+      "key_field_max_missing_like_pct": 18.42,
+      "max_type_mismatch_pct": 23.68,
+      "missing_columns": 0,
+      "unexpected_columns": 2,
+      "unexpected_non_allowlist_columns": 0,
+      "null_rule_pass": true,
+      "type_rule_pass": true,
+      "missing_columns_rule_pass": true,
+      "unexpected_columns_rule_pass": true,
+      "overall_pass": true
+    }
+  ]
+}
